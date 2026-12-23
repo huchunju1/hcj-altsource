@@ -1,0 +1,80 @@
+{
+  "name": "hcj 的软件源",
+  "identifier": "io.github.huchunju1.hcj-altsource",
+  "subtitle": "自己做的几个小应用",
+  "description": "啊哈播放器、深色图标修复、点单本，未签名 IPA，BariStore / SideStore / LiveContainer 可装。",
+  "iconURL": "https://raw.githubusercontent.com/huchunju1/hcj-altsource/main/icons/logo.png",
+  "website": "https://github.com/huchunju1/hcj-altsource",
+  "tintColor": "15337F",
+  "featuredApps": [
+    "com.hcj.AhahaPlayer",
+    "com.hcj.DarkIconFix",
+    "com.hcj.mealcalc"
+  ],
+  "apps": [
+    {
+      "name": "啊哈播放器",
+      "bundleIdentifier": "com.hcj.AhahaPlayer",
+      "developerName": "hcj",
+      "subtitle": "啊哈播放器 iOS 客户端",
+      "localizedDescription": "连接 NAS 上啊哈播放器服务端的原生客户端：刷片、浏览、收藏、进度同步、DLNA 投屏。",
+      "iconURL": "https://raw.githubusercontent.com/huchunju1/hcj-altsource/main/icons/ahaha.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.7",
+          "buildVersion": "8",
+          "date": "2026-12-23",
+          "localizedDescription": "凭据存 Keychain，token 过期自动重新登录。",
+          "downloadURL": "https://raw.githubusercontent.com/huchunju1/hcj-altsource/main/ipas/AhahaPlayer-1.0.7.ipa",
+          "size": 722978,
+          "sha256": "8198df88a762d10b3b96da8689669911441eb6fb223f04781acbdc853f5b466c",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "深色图标修复",
+      "bundleIdentifier": "com.hcj.DarkIconFix",
+      "developerName": "hcj",
+      "subtitle": "深色图标修复",
+      "localizedDescription": "把不变色的第三方应用图标做成深色版，导出给快捷指令换图标用。",
+      "iconURL": "https://raw.githubusercontent.com/huchunju1/hcj-altsource/main/icons/darkiconfix.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-17",
+          "localizedDescription": "",
+          "downloadURL": "https://raw.githubusercontent.com/huchunju1/hcj-altsource/main/ipas/DarkIconFix-1.0.ipa",
+          "size": 71563,
+          "sha256": "4e223896561cdc2da3eeb7607a0d188bfb8422aaf6b0a04918c1f4b8fb5902e3",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "点单本",
+      "bundleIdentifier": "com.hcj.mealcalc",
+      "developerName": "hcj",
+      "subtitle": "点单本",
+      "localizedDescription": "点单记录小工具。",
+      "iconURL": "https://raw.githubusercontent.com/huchunju1/hcj-altsource/main/icons/mealcalc.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2.1",
+          "buildVersion": "4",
+          "date": "2026-12-17",
+          "localizedDescription": "",
+          "downloadURL": "https://raw.githubusercontent.com/huchunju1/hcj-altsource/main/ipas/MealCalc-1.2.1.ipa",
+          "size": 626229,
+          "sha256": "0467abcf836c7c46f742b54ea92b15bcf463596b63cc824d88b93c70bd3f7676",
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
