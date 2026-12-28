@@ -64,6 +64,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.2.2",
+          "buildVersion": "5",
+          "date": "2026-12-28",
+          "localizedDescription": "新增深色与着色图标，跟随桌面外观切换。",
+          "downloadURL": "https://raw.githubusercontent.com/huchunju1/hcj-altsource/main/ipas/MealCalc-1.2.2.ipa",
+          "size": 651024,
+          "sha256": "37575dae3c971d50c756250d2bc68ade9a9fbd8884712b8af516b8d7799547ff",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.2.1",
           "buildVersion": "4",
           "date": "2026-12-17",
