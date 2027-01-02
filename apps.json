@@ -22,6 +22,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.8",
+          "buildVersion": "9",
+          "date": "2027-01-02",
+          "localizedDescription": "新增单指左右滑快进/快退（拖动预览、松手跳转），适配深色与着色图标。",
+          "downloadURL": "https://raw.githubusercontent.com/huchunju1/hcj-altsource/main/ipas/AhahaPlayer-1.0.8.ipa",
+          "size": 887964,
+          "sha256": "d4d7592d5cc5b8b31541a387658a27a8bf89a8986b80952df5a0433711623287",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.7",
           "buildVersion": "8",
           "date": "2026-12-23",
